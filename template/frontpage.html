@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <h2>🎓 Draw or Upload Image + Speak Your Question</h2>
+
+  <!-- Drawing -->
+  <canvas id="canvas" width="300" height="300" style="border:1px solid #000;"></canvas>
+  <br/>
+  <button onclick="clearCanvas()">Clear</button>
+  <br><br>
+
+  <!-- Audio -->
+  <input type="file" accept="audio/*" id="audioInput">
+  <br><br>
+
+  <button onclick="submitForm()">Submit</button>
+
+  <p><strong>AI Answer:</strong></p>
+  <div id="result"></div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
